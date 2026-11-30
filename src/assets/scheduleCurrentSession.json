@@ -723,8 +723,30 @@
       "circuit_image": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
       "date": "2026-11-29",
       "session_name": "Race",
-      "is_completed": false,
-      "top_three": []
+      "is_completed": true,
+      "top_three": [
+        {
+          "position": 2,
+          "driver_name": "George Russell",
+          "team": "Mercedes",
+          "driver_image": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+          "abbreviation": "RUS"
+        },
+        {
+          "position": 1,
+          "driver_name": "Kimi Antonelli",
+          "team": "Mercedes",
+          "driver_image": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+          "abbreviation": "ANT"
+        },
+        {
+          "position": 3,
+          "driver_name": "Oscar Piastri",
+          "team": "McLaren",
+          "driver_image": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+          "abbreviation": "PIA"
+        }
+      ]
     },
     {
       "round_number": 23,
